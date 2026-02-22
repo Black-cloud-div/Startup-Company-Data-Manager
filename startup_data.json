@@ -1,0 +1,369 @@
+{
+  "companies": [
+    {
+      "name": "NeuralPay",
+      "tagline": "AI-powered payments that think ahead",
+      "description": "NeuralPay is a next-generation payment infrastructure company that uses machine learning to predict fraud in real-time and optimize transaction routing. Their platform processes billions of transactions annually with industry-leading accuracy.",
+      "industry": "FinTech",
+      "founded_year": 2019,
+      "employee_count": 120,
+      "headquarters": "San Francisco, USA",
+      "website_url": "https://www.neuralpay.io",
+      "products": [
+        {
+          "name": "PayShield",
+          "description": "Real-time fraud detection API that scores transactions in under 50ms using ensemble ML models trained on 2B+ data points.",
+          "target_audience": "E-commerce platforms and payment processors",
+          "key_features": "Sub-50ms scoring, 99.7% fraud detection rate, explainable AI decisions",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "RouteIQ",
+          "description": "Intelligent payment routing engine that dynamically selects the optimal processor to maximize approval rates and minimize fees.",
+          "target_audience": "Enterprise merchants and marketplaces",
+          "key_features": "Dynamic routing, A/B testing, real-time analytics dashboard",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "CashFlow Predict",
+          "description": "Predictive cash flow analytics platform that forecasts a business's financial position 90 days in advance.",
+          "target_audience": "CFOs and finance teams at SMBs",
+          "key_features": "90-day forecasting, bank integration, scenario modeling",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "LedgerBlock",
+      "tagline": "DeFi compliance made simple",
+      "description": "LedgerBlock bridges traditional finance and decentralized finance by providing compliance tooling, on-chain analytics, and regulatory reporting for crypto-native businesses. They help institutions navigate the complex DeFi landscape safely.",
+      "industry": "FinTech",
+      "founded_year": 2021,
+      "employee_count": 65,
+      "headquarters": "London, UK",
+      "website_url": "https://www.ledgerblock.finance",
+      "products": [
+        {
+          "name": "ChainAudit",
+          "description": "Automated blockchain transaction monitoring tool that flags suspicious activity and generates regulatory reports for multiple jurisdictions.",
+          "target_audience": "Crypto exchanges, DeFi protocols, and financial institutions",
+          "key_features": "Multi-chain support, automated SAR filing, real-time alerts",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "TaxChain",
+          "description": "End-to-end crypto tax calculation platform that aggregates transactions across wallets and exchanges to produce accurate tax reports.",
+          "target_audience": "Individual crypto investors and accounting firms",
+          "key_features": "100+ exchange integrations, FIFO/LIFO/HIFO methods, CPA export",
+          "pricing_model": "Freemium"
+        },
+        {
+          "name": "DefiGuard",
+          "description": "Smart contract risk assessment platform that scores DeFi protocols based on code audits, liquidity, and historical risk events.",
+          "target_audience": "Institutional investors and DeFi fund managers",
+          "key_features": "Protocol risk scoring, real-time monitoring, portfolio exposure alerts",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "ComplyNet",
+          "description": "Collaborative compliance network enabling financial institutions to share anonymized AML signals to improve collective fraud detection.",
+          "target_audience": "Banks and payment processors with crypto exposure",
+          "key_features": "Privacy-preserving data sharing, federated learning, regulatory dashboards",
+          "pricing_model": "Usage-based"
+        }
+      ]
+    },
+    {
+      "name": "MediMind AI",
+      "tagline": "Clinical intelligence at the speed of care",
+      "description": "MediMind AI develops diagnostic assistance tools powered by deep learning that help physicians identify conditions faster and with greater accuracy. Their models are trained on diverse, de-identified patient datasets and are FDA-authorized.",
+      "industry": "HealthTech",
+      "founded_year": 2018,
+      "employee_count": 200,
+      "headquarters": "Boston, USA",
+      "website_url": "https://www.medimind.ai",
+      "products": [
+        {
+          "name": "RetinaScan Pro",
+          "description": "AI-powered retinal image analysis tool that detects diabetic retinopathy, glaucoma, and AMD with specialist-level accuracy in under 60 seconds.",
+          "target_audience": "Ophthalmologists and primary care clinics",
+          "key_features": "FDA-authorized, 94% sensitivity, EHR integration",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "PulmoVision",
+          "description": "Chest X-ray and CT scan analysis platform that auto-detects 20+ thoracic pathologies and prioritizes worklists for radiologists.",
+          "target_audience": "Radiology departments and telehealth providers",
+          "key_features": "20+ condition detection, worklist prioritization, audit trail",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "ClinicalNote AI",
+          "description": "Ambient AI scribe that listens to patient-physician conversations and generates structured clinical notes directly in the EHR.",
+          "target_audience": "Physicians and healthcare systems",
+          "key_features": "Real-time transcription, specialty-specific templates, HIPAA compliant",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "GenetiQ",
+      "tagline": "Personalized health starts with your DNA",
+      "description": "GenetiQ offers consumer and clinical genomics services that translate DNA data into actionable health, nutrition, and medication-response insights. Their platform integrates with wearables and EHRs to deliver continuous, personalized guidance.",
+      "industry": "HealthTech",
+      "founded_year": 2020,
+      "employee_count": 90,
+      "headquarters": "Toronto, Canada",
+      "website_url": "https://www.genetiq.health",
+      "products": [
+        {
+          "name": "GenomeKit",
+          "description": "At-home saliva DNA test kit with a companion app that delivers 500+ health trait reports covering ancestry, nutrition, fitness, and disease predisposition.",
+          "target_audience": "Health-conscious consumers",
+          "key_features": "500+ trait reports, ancestry mapping, privacy-first data model",
+          "pricing_model": "One-time"
+        },
+        {
+          "name": "PharmaGene",
+          "description": "Pharmacogenomics platform that predicts a patient's drug response based on their genetic profile, reducing adverse drug events.",
+          "target_audience": "Prescribing physicians and hospital pharmacies",
+          "key_features": "200+ drug-gene interactions, clinical decision support, EHR plugin",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "NutriDNA",
+          "description": "Personalized nutrition engine that generates meal plans and supplement recommendations optimized for an individual's genetic makeup and biomarkers.",
+          "target_audience": "Registered dietitians and wellness apps",
+          "key_features": "Genotype-specific meal plans, macro optimization, API access",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "ClinicalGenome Portal",
+          "description": "HIPAA-compliant genomic data management platform for research institutions to store, query, and analyze population-level genomic datasets.",
+          "target_audience": "Academic research centers and biobanks",
+          "key_features": "Petabyte-scale storage, GWAS tools, consent management",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "SkillForge",
+      "tagline": "Learn faster. Build smarter.",
+      "description": "SkillForge is an adaptive learning platform for software engineers that uses spaced repetition, AI-generated coding challenges, and peer mentorship to accelerate skill acquisition from beginner to job-ready in record time.",
+      "industry": "EdTech",
+      "founded_year": 2020,
+      "employee_count": 55,
+      "headquarters": "Austin, USA",
+      "website_url": "https://www.skillforge.dev",
+      "products": [
+        {
+          "name": "CodeTrack",
+          "description": "AI-powered interactive coding curriculum that adapts difficulty in real-time based on learner performance, covering 15 programming languages.",
+          "target_audience": "Aspiring and junior software developers",
+          "key_features": "Adaptive difficulty, 15 languages, live code execution sandbox",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "MentorMatch",
+          "description": "Peer-to-peer mentorship marketplace connecting learners with verified senior engineers for weekly 1-on-1 sessions and code reviews.",
+          "target_audience": "Bootcamp graduates and career changers",
+          "key_features": "Verified mentors, session scheduling, video integration",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "HireReady",
+          "description": "Technical interview preparation platform with AI-generated mock interviews, instant feedback on code quality, and employer job matching.",
+          "target_audience": "Job-seeking developers",
+          "key_features": "AI interview simulations, code quality scoring, job board integration",
+          "pricing_model": "Freemium"
+        }
+      ]
+    },
+    {
+      "name": "CampusIQ",
+      "tagline": "The operating system for modern universities",
+      "description": "CampusIQ provides an all-in-one academic management platform for universities and colleges, combining student lifecycle management, faculty tools, and institutional analytics into a single cloud-native system.",
+      "industry": "EdTech",
+      "founded_year": 2017,
+      "employee_count": 310,
+      "headquarters": "Dublin, Ireland",
+      "website_url": "https://www.campusiq.edu",
+      "products": [
+        {
+          "name": "EnrollPro",
+          "description": "AI-driven admissions management system that streamlines application review, predicts enrollment yield, and automates offer letter generation.",
+          "target_audience": "University admissions offices",
+          "key_features": "Yield prediction, document processing automation, CRM integration",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "GradeInsight",
+          "description": "Early alert system that identifies at-risk students using engagement and performance data, enabling timely advisor intervention.",
+          "target_audience": "Academic advisors and student success teams",
+          "key_features": "At-risk scoring, automated alerts, intervention tracking",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "Lecturefy",
+          "description": "AI lecture capture and transcription platform that generates searchable transcripts, auto-summaries, and quiz questions from recorded classes.",
+          "target_audience": "Faculty and students",
+          "key_features": "Auto-transcription, quiz generation, LMS integration",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "InstitutionAnalytics",
+          "description": "Executive dashboard platform providing real-time KPIs on enrollment, retention, graduation rates, and financial performance for university leadership.",
+          "target_audience": "University presidents, provosts, and board members",
+          "key_features": "Real-time KPIs, benchmarking, predictive forecasting",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "SolarGrid AI",
+      "tagline": "Intelligent energy for a sustainable planet",
+      "description": "SolarGrid AI develops software that maximizes the output and longevity of solar and hybrid renewable energy installations using predictive analytics, AI-driven fault detection, and automated grid balancing algorithms.",
+      "industry": "CleanTech",
+      "founded_year": 2019,
+      "employee_count": 80,
+      "headquarters": "Munich, Germany",
+      "website_url": "https://www.solargrid.ai",
+      "products": [
+        {
+          "name": "PanelGuard",
+          "description": "Remote monitoring and predictive maintenance platform that detects panel degradation, soiling, and faults before they impact production.",
+          "target_audience": "Solar farm operators and O&M service providers",
+          "key_features": "Fault detection, drone inspection integration, maintenance scheduling",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "YieldOptimizer",
+          "description": "AI forecasting engine that combines satellite imagery, weather data, and historical generation data to predict and maximize energy yield.",
+          "target_audience": "Renewable energy asset managers",
+          "key_features": "15-day yield forecasting, satellite data fusion, energy trading signals",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "GridBalance",
+          "description": "Automated virtual power plant controller that orchestrates distributed solar and battery assets to provide grid ancillary services.",
+          "target_audience": "Utilities and energy aggregators",
+          "key_features": "VPP orchestration, frequency regulation, revenue optimization",
+          "pricing_model": "Subscription"
+        }
+      ]
+    },
+    {
+      "name": "CarbonTrack",
+      "tagline": "Measure. Reduce. Certify.",
+      "description": "CarbonTrack helps enterprises measure, manage, and report their carbon footprint across Scope 1, 2, and 3 emissions. Their platform integrates with ERP and supply chain systems to automate data collection and generate audit-ready climate disclosures.",
+      "industry": "CleanTech",
+      "founded_year": 2021,
+      "employee_count": 45,
+      "headquarters": "Amsterdam, Netherlands",
+      "website_url": "https://www.carbontrack.earth",
+      "products": [
+        {
+          "name": "EmissionLens",
+          "description": "Automated carbon accounting platform that connects to 200+ business systems to collect activity data and calculate Scope 1/2/3 emissions.",
+          "target_audience": "Sustainability managers at mid-to-large enterprises",
+          "key_features": "200+ integrations, GHG Protocol compliant, automated data ingestion",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "SupplyChainCarbon",
+          "description": "Supplier engagement portal that collects primary emissions data from vendors and calculates product-level carbon footprints.",
+          "target_audience": "Supply chain and procurement teams",
+          "key_features": "Supplier portal, product LCA, spend-based fallback",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "ClimateDisclose",
+          "description": "Climate reporting automation tool that generates TCFD, GRI, CDP, and SEC climate-disclosure documents from a single data source.",
+          "target_audience": "CFOs, sustainability officers, investor relations teams",
+          "key_features": "Multi-framework reporting, assurance-ready exports, version control",
+          "pricing_model": "One-time"
+        },
+        {
+          "name": "CarbonMarket",
+          "description": "Verified carbon credit marketplace where companies can offset residual emissions by purchasing high-quality, project-verified credits.",
+          "target_audience": "Corporate sustainability teams pursuing net-zero targets",
+          "key_features": "Verified credits, registry integration, offset retirement certificates",
+          "pricing_model": "Usage-based"
+        }
+      ]
+    },
+    {
+      "name": "ContextAI",
+      "tagline": "Enterprise AI that understands your business",
+      "description": "ContextAI builds domain-specific large language model infrastructure for enterprises, enabling organizations to deploy secure, private AI assistants trained on their own data without any information leaving their cloud environment.",
+      "industry": "AI & SaaS",
+      "founded_year": 2022,
+      "employee_count": 75,
+      "headquarters": "New York, USA",
+      "website_url": "https://www.contextai.io",
+      "products": [
+        {
+          "name": "PrivateGPT",
+          "description": "On-premises or VPC-deployed LLM platform that enables enterprises to run powerful AI assistants on their own infrastructure with zero data egress.",
+          "target_audience": "Security-conscious enterprises in finance, legal, and healthcare",
+          "key_features": "Air-gapped deployment, SSO/SAML, role-based access controls",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "DocuMind",
+          "description": "AI document intelligence platform that ingests, indexes, and enables natural language querying of enterprise document libraries at scale.",
+          "target_audience": "Legal, compliance, and research teams",
+          "key_features": "Multi-format ingestion, semantic search, citation tracing",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "AutoAgent",
+          "description": "No-code AI workflow builder that allows non-technical users to create multi-step AI agents that automate repetitive knowledge work tasks.",
+          "target_audience": "Business analysts and operations teams",
+          "key_features": "Drag-and-drop builder, 50+ tool integrations, human-in-the-loop approval",
+          "pricing_model": "Freemium"
+        }
+      ]
+    },
+    {
+      "name": "DataWeave",
+      "tagline": "Your data pipeline, intelligently automated",
+      "description": "DataWeave is a modern data integration platform that uses AI to automatically map, transform, and validate data between disparate systems. It dramatically reduces the time and cost of building and maintaining data pipelines for analytics and operations.",
+      "industry": "AI & SaaS",
+      "founded_year": 2020,
+      "employee_count": 130,
+      "headquarters": "Seattle, USA",
+      "website_url": "https://www.dataweave.io",
+      "products": [
+        {
+          "name": "PipelineForge",
+          "description": "Visual ETL/ELT pipeline builder with AI-assisted schema mapping that can auto-generate 80% of transformation logic from sample data.",
+          "target_audience": "Data engineers and analytics engineers",
+          "key_features": "AI schema mapping, 300+ connectors, dbt-native integration",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "DataQualityAI",
+          "description": "Automated data quality monitoring platform that uses ML to detect anomalies, schema drift, and lineage breaks across your data stack.",
+          "target_audience": "Data platform teams and analytics leads",
+          "key_features": "ML anomaly detection, column-level lineage, Slack/PagerDuty alerts",
+          "pricing_model": "Usage-based"
+        },
+        {
+          "name": "SemanticCatalog",
+          "description": "AI-powered data catalog that auto-generates business descriptions, tags PII data, and enables natural language search across all data assets.",
+          "target_audience": "Chief Data Officers and data governance teams",
+          "key_features": "Auto-documentation, PII tagging, NL search",
+          "pricing_model": "Subscription"
+        },
+        {
+          "name": "StreamSync",
+          "description": "Real-time data streaming orchestration layer that guarantees exactly-once delivery between Kafka, cloud data warehouses, and operational databases.",
+          "target_audience": "Senior data engineers and platform architects",
+          "key_features": "Exactly-once delivery, schema registry, backpressure management",
+          "pricing_model": "Usage-based"
+        }
+      ]
+    }
+  ]
+}
